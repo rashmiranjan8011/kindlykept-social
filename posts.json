@@ -1526,7 +1526,8 @@
       "status": "draft",
       "caption": "Emily's November: scattered, then one scary night, then twenty minutes at a time, a plan the whole family shares.\n\nThe launch code ends tomorrow. The Family Care Kit: $29, code CARE10 takes $10 off for the first 50 families, until November 30. Link in bio.\n\nEmily is a fictional character; her pictures are made with AI.",
       "tags": "#caregiverstory #getorganized",
-      "alt": "Emily's month in four moments, from overwhelmed to calm, with the kit's dashboard."
+      "alt": "Emily's month in four moments, from overwhelmed to calm, with the kit's dashboard.",
+      "issue": 28
     },
     {
       "id": "n20",
@@ -1582,7 +1583,8 @@
       "alt": "Carousel: a five-day, 15-minute-a-day plan to organize a parent's care.",
       "pin": true,
       "pin_title": "Organize Your Parent's Care in 5 Days, 15 Minutes a Day",
-      "pin_desc": "A simple caregiver plan: medicine list, contacts, emergency fridge sheet, important papers, and a family update."
+      "pin_desc": "A simple caregiver plan: medicine list, contacts, emergency fridge sheet, important papers, and a family update.",
+      "issue": 28
     },
     {
       "id": "n21",
