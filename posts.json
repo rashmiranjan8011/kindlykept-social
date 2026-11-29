@@ -1608,7 +1608,8 @@
       "offer": "$29 · CARE10 takes $10 off · ends tonight",
       "images": [
         "Dashboard.png"
-      ]
+      ],
+      "issue": 29
     },
     {
       "id": "n22",
@@ -1621,7 +1622,8 @@
       "tags": "#familycaregiversmonth #caregiverselfcare",
       "alt": "Quote: Family Caregivers Month ends today. Caring for them doesn't. Neither should caring for you.",
       "title": "Family Caregivers Month ends today. Caring for them doesn't. Neither should caring for you.",
-      "lead": "Thank you for following Emily this month."
+      "lead": "Thank you for following Emily this month.",
+      "issue": 29
     }
   ]
 }
